@@ -1,0 +1,25 @@
+# Python 
+__pycache__/ 
+*.pyc 
+*.pyo 
+*.pyd 
+.Python 
+venv/ 
+env/ 
+.env 
+ 
+# VS Code 
+.vscode/ 
+.idea/ 
+ 
+# Project specific 
+models/*.pt 
+!models/.gitkeep 
+data/raw/ 
+data/annotated/ 
+results/ 
+*.log 
+ 
+# Docker 
+*.pid 
+*.sock 

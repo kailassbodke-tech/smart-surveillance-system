@@ -1,0 +1,28 @@
+# Core deep learning
+torch
+torchvision
+ultralytics
+
+# Computer vision
+opencv-python
+opencv-contrib-python
+Pillow
+
+# Data manipulation
+numpy
+pandas
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+PyYAML
+psutil
+albumentations
+
+# For notebooks
+jupyter
+ipykernel
